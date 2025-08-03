@@ -22,3 +22,4 @@ Associado a [Gestão Financeira/Faturamento](https://github.com/Wanderson304/Ges
 **Outros**
 
 [Planilha de precificação](https://checkout.empresaorganizada.com/56537736/?utm_source=FB&utm_campaign=TESTE%20PLANILHA%20DE%20PRECIFICA%C3%87%C3%83O%7C120232072388660537&utm_medium=CONJUNTO%20DE%20TESTE%7C120232072388720537&utm_content=AD07%7C120232438934120537&utm_term=Others&fbclid=PAQ0xDSwL8iBpleHRuA2FlbQEwAGFkaWQBqybELglaeQGnsxHKLz5k6HfRsos6G-5lL2htCnYFDVcT347rhZtW1C-vqG_8hkLofn6RVws_aem_2ybK3z2Ar0kVaKkCyaYT2Q&utm_id=120232072388660537) <br>
+[Planilha de Precificação para Papelaria e Encadernação personalizada. Como precificar meu produto](https://www.youtube.com/watch?v=z8ajBoy-r8c) <br>
