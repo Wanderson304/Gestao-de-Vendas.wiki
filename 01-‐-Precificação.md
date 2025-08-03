@@ -1,6 +1,7 @@
 **Precificação**
 
 Associado a [Gestão Financeira](https://github.com/Wanderson304/Gest-o-Financeira/wiki/Gest%C3%A3o-de-custo) <br>
+Associado a [Gestão Financeira/Faturamento](https://github.com/Wanderson304/Gest-o-Financeira/wiki/Faturamento) <br>
 
 [Curso Precificação Descomplicada](https://www.youtube.com/playlist?list=PL-2FyWHcRxs0MI953c6CRLABtosTnB6kr) <br>
 [Curso Gratuito de precificação (preço) de produtos e serviços](https://www.youtube.com/watch?v=ta_mMwpPmgg) <br>
