@@ -15,6 +15,7 @@ Associado a [Gestão Financeira/Faturamento](https://github.com/Wanderson304/Ges
 [Lucro x Despesas - Otimize o Processo de Formação do seu Preço de Venda - [Aula 6 - Lucratividade]](https://www.youtube.com/watch?v=pu_cVwDh6zM) <br>
 [Método Pricing - Como Otimizar sua Lucratividade - [Aula 7 - Lucratividade]](https://www.youtube.com/watch?v=QWcL3d-FaHY) <br>
 [Custo e Lucratividade de Produtos](https://www.youtube.com/watch?v=ctuoS6UsZC8) <br>
+[Curso de precificação](https://clube.metodogo.com/1/precificago-pm/2/aula-01-bem-vindoa/) - [[A senha de acesso está na pasta gestão de vendas > Precificação) <br>
 
 [Desvendando a Precificação e Lucratividade](https://www.youtube.com/watch?v=aD_UeSvUoh4&list=PLtaCibRup_qIGe0204L9-RFe-rpZTpT8h) <br>
 [Manual Power Pricing](https://www.youtube.com/playlist?list=PLtaCibRup_qI-eKZag-lIxqnn0tSPSp5g) <br>
